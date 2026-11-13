@@ -22,7 +22,7 @@
 
 ## 🧭 Overview
 
-SniperEA Pro v3.00 is a production-grade Expert Advisor designed for professional discretionary-style automation on MetaTrader 5. It runs a multi-indicator confluence system — requiring 2 out of 3 (or strict 3 of 3) confirmations across RSI, MACD, and Stochastic before entering. Trend is validated by EMA 50/200 alignment on both H1 (trend) and M5 (entry) timeframes. Price action patterns (engulfing, pin bars) are used for final entry timing.
+SniperEA Pro v3.00 is an Expert Advisor for discretionary-style automation on MetaTrader 5. It runs a multi-indicator confluence system — requiring 2 out of 3 (or strict 3 of 3) confirmations across RSI, MACD, and Stochastic before entering. Trend is validated by EMA 50/200 alignment on both H1 (trend) and M5 (entry) timeframes. Price action patterns (engulfing, pin bars) are used for final entry timing.
 
 Trades multiple symbols concurrently (XAUUSD, EURUSD, GBPJPY, GBPUSD by default) with per-symbol ATR-scaled SL/TP, daily P&L limits, spread filter, and London/NY session control.
 
